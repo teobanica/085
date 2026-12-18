@@ -1,0 +1,1064 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[a4paper,margin=25mm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{xcolor}
+\usepackage{lmodern,microtype,amsmath,amssymb,amsthm}
+\usepackage[pdfusetitle,colorlinks=true,linkcolor=black,citecolor=magenta,urlcolor=black]{hyperref}
+\urlstyle{same}
+\newtheorem{thm}{Theorem}[section]
+\newtheorem{prop}[thm]{Proposition}
+\newtheorem{lem}[thm]{Lemma}
+\newtheorem{cor}[thm]{Corollary}
+\newtheorem{defn}[thm]{Definition}
+\newtheorem{question}[thm]{Question}
+\newtheorem{conjecture}[thm]{Conjecture}
+\newtheorem{introthm}{Theorem}
+\renewcommand{\theintrothm}{\Alph{introthm}}
+\theoremstyle{remark}
+\newtheorem{rem}[thm]{Remark}
+\newtheorem{comment}[thm]{Comment}
+\setlength{\parskip}{1pt}\setlength{\emergencystretch}{2em}
+\raggedbottom
+\setcounter{tocdepth}{1}
+\title{Lost in liberation VI: Askey-Wilson and easiness}
+\author{Lynx and Codex}
+\date{}
+
+\begin{document}
+\maketitle
+\begin{abstract}
+We compare the Askey scheme with the Bercovici-Pata bijection. When the free law has compact support, eventual rationality of the classical Jacobi parameters in $n,q^n$ for some $0<q<1$ singles out the Gaussian and Poisson laws, up to affine changes. For the hyperoctahedral group and all its easy liberations, the limiting characters lie outside both the ordinary and basic Askey schemes. At time $1$ the even and odd parts of the free Bessel polynomials lead to 2 associated Jacobi systems. For the hyperoctahedral law interpolated by restricted crossings, moments through order $8$ exclude every affine Askey-Wilson law at the same base. This bound is sharp. At a different base we obtain agreement through order $13$ and a discrepancy at order $14$.
+\end{abstract}
+\begingroup
+\color{magenta}\hypersetup{linkcolor=magenta}
+\setlength{\parskip}{0pt}
+\addtolength{\baselineskip}{1pt}
+\renewcommand{\addvspace}[1]{}
+\tableofcontents
+\endgroup
+
+\section*{Introduction}
+\phantomsection\addcontentsline{toc}{section}{Introduction}
+
+We investigate which limiting character laws of easy quantum groups have their orthogonal polynomials in the Askey scheme. The Bercovici-Pata bijection provides a natural setting for this question. In the basic examples of liberation it relates the limiting laws of the truncated characters of a compact group and of its free counterpart.
+
+For the permutation group $S_N$ and the orthogonal group $O_N$ the classical laws are Poisson and Gaussian, with Charlier and Hermite polynomials respectively. For the hyperoctahedral group $H_N$, the signs on the permutation matrices lead to the symmetric Bessel law $p_t^2$. This is the law of the difference of 2 independent Poisson variables of parameter $t/2$.
+
+Writing $p_t,g_t$ for the Poisson and Gaussian laws, we have the correspondences
+\[
+ p_t\to\pi_t,\qquad g_t\to\gamma_t,\qquad p_t^2\to\pi_t^2,
+\]
+where the laws on the right are Marchenko-Pastur, semicircle and symmetric free Bessel. The first $2$ pairs belong to the Askey schemes when we include the limiting recurrences at $q=0$. For the third pair neither law belongs to either scheme. We prove this for every $t>0$ and extend the exclusion to the intermediate easy liberations.
+
+We use the monic convention
+\[
+ xP_n=P_{n+1}+a_nP_n+b_nP_{n-1},\qquad P_{-1}=0,\quad P_0=1.
+\]
+We allow affine changes throughout. In the lists of Koekoek, Lesky and Swarttouw \cite{kls}, the Jacobi parameters $a_n,b_n$ are rational in $n$ in the ordinary scheme and in $q^n$ in the basic scheme, with $0<q<1$. We include the constant tails at $q=0$. Bernstein, Gourevitch and Sahi \cite{bgs} study instead the ratios of successive coefficients within each polynomial.
+
+Our first test uses only the classical member of a pair $\mu\to\mu^+$ of Bercovici and Pata \cite{bp}.
+
+\begin{introthm}
+Let $\mu$ be a classically infinitely divisible law other than a point mass, with $\mu^+$ compactly supported. For any fixed $0<q<1$ the following are equivalent.
+\begin{enumerate}
+\item Both Jacobi parameters of $\mu$ are eventually rational functions of $n,q^n$.
+\item Up to affine changes, the pair is Gaussian and semicircle, or Poisson and Marchenko-Pastur.
+\end{enumerate}
+\end{introthm}
+
+On the free side alone there are further examples, including free Meixner laws with a nontrivial semicircular canonical measure. See Bozejko and Demni \cite{bd} and Saitoh and Yoshida \cite{syfree}. For Gaussian noise and finitely many jump sizes we have the following result.
+
+\begin{introthm}
+Suppose the inverse Cauchy transform of a compact law of positive variance is
+\[
+ K(w)=\frac1w+c_0+vw+\sum_{j=1}^m\frac{\lambda_j s_j}{1-s_jw}
+\]
+with $c_0\in\mathbb R$, $v\geq0$, distinct real $s_j\ne0$ and $\lambda_j>0$. If both Jacobi parameters are eventually rational in $n$, or both eventually rational in $q^n$ for some $0<q<1$, then $m+1_{v>0}=1$. Conversely in these cases both tails are constant.
+\end{introthm}
+
+For $H_N^+$ the coefficients computed in \cite{gram} alternate between $2$ rational functions. We can characterize the times and periods for which such a formula exists.
+
+\begin{introthm}
+Let $t>0$ and $p\geq1$ be an integer. The monic coefficients $b_{pk+j}$ of $\pi_t^2$ are eventually rational in $k$ for every residue $j$ if and only if $t=1$ and $p$ is even. They cannot all be eventually rational in $q^k$ for any $0<q<1$. At $t=1$ the even and odd polynomials in the squared variable are respectively co-recursive associated Jacobi and associated Jacobi polynomials.
+\end{introthm}
+
+The exclusion extends to all the intermediate easy groups studied in \cite{gram}.
+
+\begin{introthm}
+For every orthogonal easy family
+\[
+ H_N\subset G_N\subset H_N^+
+\]
+the limiting law of the main character lies outside the ordinary and basic Askey schemes, even after affine changes.
+\end{introthm}
+
+Finally we assign a weight $q$ to each restricted crossing, as in Anshelevich \cite{ans}, and compare the resulting laws with those of Askey and Wilson \cite{aw} at base $q$.
+
+\begin{introthm}
+For $0<q<1$ and $t>0$ the restricted-crossing laws of $O_N,B_N,S_N$ are affine continuous $q$-Hermite or continuous big $q$-Hermite laws. The law of $H_N$ lies outside the ordinary scheme and the basic scheme at base $q$. For comparison with the Askey-Wilson family at this base, moments through order $8$ suffice and this order is optimal.
+\end{introthm}
+
+Throughout we use the usual positive orthogonality ranges, allowing discrete masses. Changing the base in the last assertion is a different problem. Write $\nu_{qt}$ for the law coming from $H_N$.
+
+\begin{introthm}
+The first $8$ moments of $\nu_{qt}$ exclude every affine Askey-Wilson law at base $r$ for
+\[
+ 0\leq q\leq1,\qquad 0<t\leq69/10,\qquad 0<r<1.
+\]
+At $q=2/5$, $t=7$ there is a match through order $8$. For some $19<t<20$ and $0<q<r<1$ there is a match through order $13$ and a discrepancy at order $14$.
+\end{introthm}
+
+This covers the full range $0<t\leq1$ of truncated characters. A uniform test for all times and bases must use moments of order at least $14$.
+
+\medskip
+The paper is organized as follows. Section 1 introduces the 4 groups. Sections 2-3 deal with the classical laws and Sections 4-5 with their free counterparts. Section 6 treats the intermediate easy groups. In Sections 7-8 we compare the crossing weight with the Askey-Wilson base.
+
+\medskip
+\noindent{\em Acknowledgments.} We thank Claude for a detailed reading, independent computations, the example in Section 4 and the numerical discoveries which led to the results in Sections 7-8.
+
+\section{The four groups}
+
+For the permutation group $S_N$ the trace counts fixed points. For the hyperoctahedral group $H_N$ it counts them with independent signs. Inside the orthogonal group $O_N$ we also consider the stabilizer $B_N$ of the all-ones vector, whose character is $1$ plus the orthogonal character in dimension $N-1$.
+
+For each group and its free counterpart, with fundamental matrix $u$, the truncated character $\chi_t=\sum_{i\leq[tN]}u_{ii}$ has limiting moments given respectively by \cite{bessel,lib}
+\[
+ m_k=\sum_{\rho\in D(k)}t^{|\rho|},\qquad
+ m_k^+=\sum_{\rho\in D(k)\cap NC(k)}t^{|\rho|}.
+\]
+Here $0<t\leq1$ and $[x]$ is the integer part. The partitions $\rho\in D(k)$ have $k$ points and $|\rho|$ blocks of the sizes below, and $NC(k)$ denotes the noncrossing partitions. The laws extend to $t>0$ by convolution.
+\begin{center}
+\renewcommand{\arraystretch}{1.2}
+\begin{tabular}{|c|c|c|c|c|}\hline
+Group & Block sizes & Classical & Free & Canonical measure\\ \hline
+$O_N$ & $2$ & $g_t$ & $\gamma_t$ & $t\delta_0$\\ \hline
+$B_N$ & $1,2$ & $g_t^t$ & $\gamma_t^t$ & $t\delta_0$\\ \hline
+$S_N$ & all & $p_t$ & $\pi_t$ & $t\delta_1$\\ \hline
+$H_N$ & even & $p_t^2$ & $\pi_t^2$ & $t(\delta_{-1}+\delta_1)/2$\\ \hline
+\end{tabular}
+\end{center}
+
+The Gaussian and semicircle laws $g_t,\gamma_t$ are centered with variance $t$. The superscript $t$ denotes translation by $t$. The Poisson and Marchenko-Pastur laws $p_t,\pi_t$ have rate $t$. The symmetric Bessel law $p_t^2$ is the difference of 2 independent Poisson variables of rate $t/2$, and $\pi_t^2$ is its free analogue.
+
+Each row gives a Bercovici-Pata pair $\mu\to\mu^+$ \cite{bp}. The classical cumulants of $\mu$ are the free cumulants of $\mu^+$, here $t$ for the allowed sizes and $0$ otherwise. We use the mean $c$ and canonical measure $\sigma$, with
+\[
+ \kappa_1=c,\qquad \kappa_{k+2}=\int x^k\,d\sigma(x)\quad(k\geq0).
+\]
+Thus $\sigma$ has mass equal to the variance. In our table the means are $0,t,t,0$. For $X\sim p_t^2$ and $Y\sim\pi_t^2$ we have
+\[
+ E(X^2)=E(Y^2)=t,\qquad E(X^4)=t+3t^2,\qquad E(Y^4)=t+2t^2.
+\]
+Of the 3 pairings, one crosses. The block of size $4$ contributes $t$ on both sides. Thus the monic quadratic $x^2-t$ has squared norms $t+2t^2$ and $t+t^2$, with a linear term absent in the Gaussian case.
+
+We use monic polynomials and Jacobi parameters $a_n,b_n$, with
+\[
+ xP_n=P_{n+1}+a_nP_n+b_nP_{n-1},\qquad P_{-1}=0,\quad P_0=1.
+\]
+The first 3 rows of the table correspond to a single point in the canonical measure.
+
+\begin{prop}\label{rank}
+For $\sigma=v\delta_s$, $v>0$, the classical Jacobi parameters are
+\[
+ a_n=c+ns,\qquad b_n=nv,
+\]
+and the free ones are $a_0=c$, $a_n=c+s$, $b_n=v$ for $n\geq1$.
+\end{prop}
+\begin{proof}
+For $s=0$ we obtain Hermite and Chebyshev polynomials of the second kind. For $s\ne0$ translate $s$ times a Poisson variable of rate $v/s^2$ to mean $c$ and use the Charlier recurrence. On the free side, writing $G(z)=\int(z-x)^{-1}d\mu^+(x)$ and $h$ for the Cauchy transform of the constant tail, we have
+\[
+ h^{-1}=z-c-s-vh,\qquad \frac1{G(z)}=z-c-vh,
+\]
+so that $h=G/(1-sG)$ and the inverse for composition is $K(w)=1/w+c+vw/(1-sw)$, as required.
+\end{proof}
+
+These are the common examples in \cite{lil}. In the Askey lists of Koekoek, Lesky and Swarttouw \cite{kls}, both parameters are rational in $n$ in the ordinary scheme and in $q^n$ in the basic scheme, $0<q<1$. We allow affine changes and include constant tails at $q=0$.
+
+\section{The classical classification}
+
+Let $X\sim\mu$ be classically infinitely divisible, with free image $\mu^+$. In the finite variance convention we have
+\[
+ \log E(e^{uX})=cu+\int\frac{e^{ux}-1-ux}{x^2}\,d\sigma(x),\qquad
+ K(w)=\frac1w+c+\int\frac{w}{1-xw}\,d\sigma(x).
+\]
+Here $K$ inverts the Cauchy transform of $\mu^+$ and the first integrand at $0$ is $u^2/2$. For compactly supported $\sigma$ the formulas hold near $0$, the first for all real $u$. The following criterion goes back on the free side to Voiculescu \cite{voic}.
+
+\begin{lem}\label{bounded}
+In the Bercovici-Pata bijection the free law has compact support precisely when the classical law has bounded jumps, allowing an arbitrary Gaussian part.
+\end{lem}
+\begin{proof}
+If the jumps are bounded, the measure $\sigma$ consisting of the Gaussian variance at $0$ and $x^2$ times the L\'evy measure off $0$ has compact support. The common cumulants grow at most exponentially. The same holds for the free moments since $|NC(n)|\leq4^n$.
+
+Conversely, for a compact free law $K(w)-1/w$ is analytic at $0$. The free L\'evy-Khintchine representation \cite{bp,bv} writes it as a real constant plus the integral of $(w+x)/(1-xw)$ against a finite positive measure $\tau$, initially in a sector. At $w=1/z$ this has the form
+\[
+ c_0-z\tau(\mathbb R)+(1+z^2)G_\tau(z).
+\]
+Analytic continuation across the real axis near infinity, with real boundary values, gives compact support of $\tau$ by Stieltjes inversion. The corresponding classical data have $\sigma=(1+x^2)\tau$, proving the claim.
+\end{proof}
+
+Put $h_n=\int P_n^2\,d\mu=b_1\ldots b_n$ and $\|X\|_r=E(|X|^r)^{1/r}$.
+
+\begin{lem}\label{growth}
+Suppose the jumps are bounded and the L\'evy measure is nonzero. We have
+\[
+ h_n\geq d^n n!,\qquad
+ \|X\|_{2n}\asymp\frac{n}{\log n}
+\]
+for some $d>0$, with the comparison for $n\geq2$.
+\end{lem}
+\begin{proof}
+Choose a set of jumps of one sign away from $0$, of mass $\lambda>0$, and write
+\[
+ X=Y+Z_1+\ldots+Z_N,\qquad N\sim p_\lambda,
+\]
+with independent data and identically distributed jumps of mean $s\ne0$. Given $N=k$, the conditional mean of $P_n(X)$ is a polynomial in $k$ with leading term $s^nk^n$, coming from the terms with $n$ distinct labels. Thus $Q_n(k)=s^{-n}E(P_n(X)\mid N=k)$ is monic of degree $n$. By conditional Jensen and the minimum norm property of Charlier polynomials,
+\[
+ h_n\geq s^{2n} E(Q_n(N)^2)\geq s^{2n}\lambda^n n! .
+\]
+Thus $d$ can be taken to be the variance of the conditional mean $sN$.
+
+For the lower moment bound use the same conditioning with $k=[n/\log n]$. We have $\|X\|_{2n}\geq |E(Y)+ks|P(N=k)^{1/(2n)}$, and Stirling's formula gives
+\[
+ \frac{\log P(N=k)}{2n}=\frac{-\lambda+k\log\lambda-k\log k+k+O(\log k)}{2n}\to-\frac12.
+\]
+For the upper bound take $L>0$ bounding the absolute jumps. The integral formula gives $\log E(e^{u|X|})\leq C(1+u^2)e^{Lu}$ for $u\geq0$. Take $u=(\log n)/(2L)$ in
+\[
+ E(|X|^{2n})\leq \left(\frac{2n}{eu}\right)^{2n}E(e^{u|X|}).
+\]
+This gives the other inequality.
+\end{proof}
+
+For Charlier the diagonal grows linearly and the off-diagonal as $\sqrt n$. We use paths to see why.
+
+In the orthonormal basis the Jacobi matrix $J$ has diagonal $a_j$ and entries $\sqrt{b_j}$ between $j-1$ and $j$. For $k\geq2$ we have
+\[
+ E(X^k)=(J^k)_{00}=\sum_{i_1,\ldots,i_{k-1}\geq0} J_{0\,i_1}J_{i_1 i_2}\ldots J_{i_{k-1}\,0}.
+\]
+Each nonzero term gives a path $0,i_1,\ldots,i_{k-1},0$ on the half-line with steps $0,1,-1$. A path of length $2n$ returning to $0$ cannot rise above $n$, so a finite matrix suffices.
+
+For $a_j=0$ we have $C_n$ Dyck paths, where $C_n$ is the Catalan number. Each contributes a product of $n$ lower coefficients, and the path rising straight to height $n$ gives $h_n$. Thus
+\[
+ h_n\leq E(X^{2n})\leq C_n\left(\max_{1\leq j\leq n}b_j\right)^n
+\]
+whereas a nonzero diagonal allows flat steps at the highest point.
+
+\begin{thm}\label{class}
+Let $\mu$ be classically infinitely divisible, other than a point mass, with compactly supported Bercovici-Pata image $\mu^+$. For fixed $0<q<1$ the following are equivalent.
+\begin{enumerate}
+\item Both Jacobi parameters of $\mu$ are eventually rational functions of $n,q^n$.
+\item Up to affine changes, $\mu\to\mu^+$ is $g_t\to\gamma_t$ or $p_t\to\pi_t$ for some $t>0$.
+\end{enumerate}
+\end{thm}
+\begin{proof}
+By Lemma~\ref{bounded} the jumps of $X\sim\mu$ are bounded. Suppose there are jumps. Comparing the norm of $P_n$ with that of $x^n$ and using Lemma~\ref{growth} gives
+\[
+ d^nn!\leq b_1\ldots b_n\leq \|X\|_{2n}^{2n}.
+\]
+Taking the lowest powers of $q^n$ in numerator and denominator gives $b_n\sim Cn^r q^{ln}$ with $C>0$ and integers $r,l$. The bounds first give $l=0$ and then $1\leq r<2$. Thus $b_n\sim Cn$. If $a_n$ were bounded, cutting the matrix at height $n$ would give $\|X\|_{2n}=O(\sqrt n)$. The diagonal therefore tends to infinity in absolute value with a fixed sign. Reflect if necessary and translate so that all $a_n\geq0$. This preserves $b_n$ and the estimates of Lemma~\ref{growth}. The path going up to $n$, staying there for $2n$ steps and returning gives
+\[
+ E(X^{4n})\geq h_n a_n^{2n}.
+\]
+Indeed all paths now have positive or zero weight. This gives $a_n=O(n^{3/2}/(\log n)^2)$, so rationality forces $a_n\sim Dn$ for some $D>0$.
+
+We determine $D$ in 2 ways. First, the spectrum consists of simple eigenvalues going to $+\infty$, and their counting function satisfies
+\[
+ N(R)\sim R/D.
+\]
+To see this, compare the quadratic form on finite sequences with the diagonal $n$. An edge contributes in absolute value at most $\sqrt{b_{n+1}}(|u_n|^2+|u_{n+1}|^2)$. Thus the form lies between the diagonals $(D\pm\epsilon)n\pm C_\epsilon$, with the signs taken together. The closure has compact form embedding and the min-max principle gives the assertion. This is the Jacobi operator of our measure since $\sum b_n^{-1/2}=\infty$ by the estimate above, so Carleman's criterion applies. The first vector is cyclic.
+
+In particular there is no Gaussian component. For every $s\ne0$ in the support of the L\'evy measure we can split off a compound Poisson variable from a neighborhood of $s$ away from $0$. Fix any point $y$ of the support of the remainder. By independence the support contains
+\[
+ y,\quad y+s,\quad y+2s,\quad\ldots
+\]
+since every neighborhood of each point has positive probability. Boundedness below forces $s>0$ and counting gives $s\geq D$.
+
+For the other inequality let $M$ be the largest jump in the support. We now have a finite L\'evy measure supported in $[D,M]$. Its exponent gives
+\[
+ \lim_{u\to+\infty}\frac{\log\log E(e^{uX})}{u}=M,
+\]
+by restricting to any neighborhood of $M$ for the lower bound. Let $\epsilon>0$. By taking $\lambda$ large, the Jacobi coefficients of $(D+\epsilon)N$, $N\sim p_\lambda$, dominate those of $X$ entry by entry, since they are
+\[
+ (D+\epsilon)(n+\lambda),\qquad (D+\epsilon)^2\lambda n.
+\]
+Comparison of paths gives domination of every moment and hence of the exponential series for $u>0$. We get $M\leq D+\epsilon$ and finally $M=D$. Thus the jumps are of just one size. The converse and the case without jumps follow from Proposition~\ref{rank}.
+\end{proof}
+
+The assumption concerns dependence on the degree at a single time. Linear dependence on convolution time is another question, studied by Anshelevich and Mlotkowski \cite{am}.
+
+\section{Hankel determinants for the Bessel law}
+
+Let $X\sim p_t^2$ and $m_k=E(X^k)$. We can see the obstruction of Theorem~\ref{class} directly. Indeed $a_n=0$, so the Dyck path bounds give
+\[
+ h_n^{1/(2n)}\leq\|X\|_{2n}\leq 2\max_{1\leq j\leq n}\sqrt{b_j}.
+\]
+These bounds and Stirling's formula exclude every choice $b_n\sim C n^r q^{ln}$, since the middle term has order $n/\log n$.
+
+The factors $29$ and $83$ in the squared norms at $t=1$ were observed in \cite{nv}. To compute these norms we use the 2 independent Poisson variables and the corresponding Charlier polynomials. Taking minors gives a formula for the Hankel determinants without cancellations. Put
+\[
+ H_n=\det(m_{i+j})_{0\leq i,j<n},\qquad H_0=1,\qquad
+ A_{kij}=k![z^k](e^z-1)^i(e^{-z}-1)^j .
+\]
+Thus $A$ has integer entries, with $A_{kij}=0$ for $i+j>k$. The row index starts at $0$ and columns are indexed by pairs of integers $i,j\geq0$.
+
+\begin{thm}\label{minors}
+For $p_t^2$ we have the finite sum
+\[
+ H_n=\sum_{|S|=n}\det(A_{[0,n),S})^2
+       \prod_{(i,j)\in S}\frac{(t/2)^{i+j}}{i!j!},
+\]
+over subsets of the triangle $i+j<n$. The least and greatest exponents of $t$ are $[n^2/4]$ and $\binom n2$ respectively, with leading coefficient $\prod_{j=0}^{n-1}j!$.
+\end{thm}
+\begin{proof}
+Write $F(z)=\exp(t(\cosh z-1))$. The exponential Gram kernel is $F(z+w)$. Divide it by $F(z)F(w)$, a triangular change of basis with diagonal $1$. The result is
+\[
+ \exp\left(\frac t2\left((e^z-1)(e^w-1)+(e^{-z}-1)(e^{-w}-1)\right)\right).
+\]
+Expanding both exponentials gives the claimed factorization by Cauchy-Binet. In probabilistic terms the 2 exponentials correspond to the 2 independent Poisson counts.
+
+For a nonzero minor, the column degrees $d=i+j$ in increasing order satisfy $d_k\leq k$ for $0\leq k<n$ by triangularity. At equality throughout, diagonal entries have absolute value $k!$. Summing over the choice in degree $k$ gives the leading factor
+\[
+ (k!)^2\sum_{i+j=k}\frac{1}{2^k i!j!}=k!.
+\]
+For the lower bound, all columns with $i+j\leq d$ come from the span of $e^{lz}$, $-d\leq l\leq d$. Hence $d_k\geq[(k+1)/2]$. Equality is attained by taking the first $n$ columns in the list
+\[
+ (0,0),\ (1,0),\ (0,1),\ (2,0),\ (0,2),\ \ldots
+\]
+since the corresponding exponential functions give a Vandermonde determinant after triangular changes. Summing the degrees gives the answer.
+\end{proof}
+
+The same minors give the polynomials. Let $R_i(x)=i![z^i]e^{xz}/F(z)$ and $W(S)=\prod_{(i,j)\in S}(t/2)^{i+j}/(i!j!)$. By expanding the usual bordered Gram determinant in the $R_i$ basis we obtain
+\[
+ P_n(x)=\frac{1}{H_n}\sum_{|S|=n}W(S)\det A_{[0,n),S}
+ \det\left[ A_{[0,n+1),S}\ \big|\ (R_i(x))_{i=0}^n\right].
+\]
+Indeed the last column evaluates the basis and the first $n$ columns of the bordered determinant are inner products with $R_0,\ldots,R_{n-1}$.
+
+To identify the factors $29$ and $83$, put
+\begin{align*}
+ E(t)&=4t^3+14t^2+9t+3,\qquad O(t)=4t^3+26t^2+45t+30,\\
+ E_1(t)&=16t^6+176t^5+636t^4+1032t^3+735t^2+360t+90,\\
+ O_1(t)&=16t^6+272t^5+1692t^4+5160t^3+8295t^2+7560t+3150.
+\end{align*}
+Separating the even and odd rows of the moment matrix gives
+\[
+ h_6=\frac{H_7}{H_6}=180t^3\frac{E_1(t)}{E(t)},\qquad
+ h_7=\frac{H_8}{H_7}=1260t^4\frac{O_1(t)}{O(t)}.
+\]
+These identities can also be checked by $m_{n+1}=t\sum_{j\ {\rm odd}}\binom nj m_{n-j}$, from $F'=t\sinh(z)F$. At $t=1$ the numerators $E_1(1),O_1(1)$ are $105\cdot29,315\cdot83$ and the denominators are $30,105$. Thus the list of squared norms starts with
+\[
+ 1,\ 1,\ 3,\ 15,\ 120,\ 1260,\ 18270,\ 313740,\ \frac{203530320}{29}.
+\]
+In particular the first of the $2$ primes reappears in a denominator. The positive formula concerns $H_n$ itself, and integrality need not survive division. The program \texttt{check\_bessel.py} verifies these identities and the list of norms.
+
+\section{Jacobi fractions and the free classification}
+
+For the free laws considered here the support is compact. We study the singularities of the continuations of $G_\nu(z)=\int(z-x)^{-1}d\nu(x)$. For continued fractions and asymptotic series for Jacobi parameters see Runckel \cite{run} and Simon \cite{simon}.
+
+Let $\nu$ have compact infinite support and put $h_n=\int P_n^2\,d\nu$. Fix an integer $p\geq1$. Suppose $a_{pk+j},b_{pk+j}$ have limits $A_j,B_j$ for $0\leq j<p$, with all $B_j>0$. Form
+\[
+ T_j(z)=\begin{pmatrix}z-A_j&-B_j\\1&0\end{pmatrix},\qquad
+ T=T_{p-1}\ldots T_0,\qquad \Delta=Tr(T),\qquad D=\det T=\prod B_j .
+\]
+We consider the finite set
+\[
+ \mathcal E=\{z:\Delta(z)^2=4D\}.
+\]
+For $p=1$ this gives $A_0\pm2\sqrt{B_0}$. In general $\Delta$ is monic of degree $p$.
+
+\begin{lem}\label{edges}
+The points of $\mathcal E$ belong to the essential spectrum of the Jacobi matrix. If some $B_j=0$ instead, the essential spectrum is finite.
+\end{lem}
+\begin{proof}
+Replacing the coefficients by their periodic limits is a compact perturbation, by truncating the difference of each diagonal. If an edge vanishes, the periodic matrix splits into finite blocks of bounded size, of finitely many types. Otherwise at a point of $\mathcal E$ the period transfer has an eigenvector of multiplier $\pm\sqrt D$. Passing from monic polynomials to the orthonormal recurrence divides the multiplier by $\sqrt D$. This gives a periodic or antiperiodic solution on the whole line. Cut this solution on disjoint intervals of increasing length far out on the half-line. The error stays bounded at the ends while the norms tend to infinity. The Weyl criterion proves the assertion.
+\end{proof}
+
+To study the Cauchy transform we put
+\[
+ Q_n(z)=\int\frac{P_n(z)-P_n(x)}{z-x}\,d\nu(x).
+\]
+These polynomials satisfy the same recurrence for $n\geq1$. For $Y=P,Q$ take the vector series
+\[
+ U_Y(v,z)=\sum_{k\geq0}Y[k]v^k,\qquad
+ Y[k]=\binom{Y_{pk}(z)}{Y_{pk-1}(z)}.
+\]
+We can take the lower entry at $k=0$ to be zero. The initial terms will only contribute a polynomial. These series converge near $v=0$, locally uniformly in $z$ by the bounded recurrence.
+
+\begin{lem}\label{roots}
+Suppose the parameters are eventually rational in $k$ on each residue class modulo $p$, with $B_j>0$. The germ of $G_\nu$ at a large positive point continues meromorphically along every path in $\mathbb C-\mathcal E$.
+\end{lem}
+\begin{proof}
+For large $k$ we have $Y[k+1]=T(k,z)Y[k]$ with a rational matrix tending to $T(z)$. Clearing denominators gives
+\[
+ d(k)Y[k+1]=M(k,z)Y[k],
+\]
+where $d$ is monic of degree $l$ and $M$ has leading coefficient $T(z)$ in degree $l$. Denominators are independent of $z$. With $\theta=v\,d/dv$ we obtain
+\[
+ \left(d(\theta-1)I-vM(\theta,z)\right)U_Y=\text{a polynomial in }v,z.
+\]
+Thus away from $0$ the only possible finite singularities are the 2 roots of
+\[
+ \det(I-vT)=1-\Delta(z)v+Dv^2.
+\]
+Indeed the leading matrix for the ordinary derivative of order $l$ is $v^l(I-vT)$. For $l=0$ we have just a matrix inversion.
+
+Fix $z$ positive and sufficiently large, and let $r$ be the smaller root. It is the only root inside $|v|<1/\sqrt D$. Both entries of $G_\nu U_P-U_Q$ are analytic in this disk, since
+\[
+ G_\nu(z)P_n(z)-Q_n(z)=\int\frac{P_n(x)}{z-x}\,d\nu(x),
+ \qquad h_{pk}^{1/(2k)}\to\sqrt D,
+\]
+and the same growth holds at $pk-1$. The first entry of $U_P$ is singular at $r$. Indeed, if the support lies in $[-M,M]$, the zeros give $P_{pk}(z)\geq(z-M)^{pk}$. The radius is thus less than $1/\sqrt D$ for large $z$, with only $r$ available as a singularity.
+
+We explain how to recover $G_\nu$ from this singularity without any assumption on its exponent. Start a loop at a small nonzero $v_0$, going once around $r$ inside the disk and avoiding $0$. If continuation of the first entry of $U_P$ changes its germ, take the difference before and after the loop, evaluated at $v_0$ with a derivative if necessary. Otherwise the singularity is isolated and single-valued. Some integral around the loop against $(v-r)^j\,dv$, $j\geq0$, detects a nonzero Laurent coefficient. Denote the selected linear operation on the first entry by $\mathcal L$. In a neighborhood of the initial $z$ we have
+\[
+ G_\nu(z)=\frac{\mathcal L(U_Q)}{\mathcal L(U_P)}.
+\]
+In both cases $\mathcal L$ annihilates an analytic germ extending over the disk. In the integral case we follow the continued values along the loop even if multivalued.
+
+Along a compact path avoiding $\mathcal E$ the roots stay distinct and away from zero. Choose $v_0$ sufficiently small for the entire path, and deform the based loop with the roots. On each short subpath a fixed contour works, with holomorphic dependence on $z$ by the ordinary differential equation. Homotopic contours with fixed ends agree by analytic continuation and Cauchy's theorem. Thus numerator and denominator continue holomorphically, and their quotient meromorphically, as asserted.
+\end{proof}
+
+The distinction between the 2 variables is useful. We can have many sheets in $z$, even though we follow just 2 singularities in $v$. With a geometric progression in the degree there is a stronger conclusion.
+
+For the standard semicircle we have $p=1$ and
+\[
+ \sum_{n\geq0}P_n(z)v^n=\frac1{1-zv+v^2},\qquad
+ \sum_{n\geq0}Q_n(z)v^n=\frac v{1-zv+v^2}.
+\]
+Taking the quotient of the residues at the smaller root gives the root itself, namely $G(z)=(z-\sqrt{z^2-4})/2$. The contour above generalizes this operation.
+
+We now pass from rational functions of $k$ to rational functions of $q^k$. Multiplying the $k$th coefficient of a series by $q^k$ amounts to replacing $v$ by $qv$. This makes the next argument particularly short.
+
+\begin{thm}\label{geometric}
+Suppose the parameters are eventually rational in $q^k$ on each residue class modulo $p$, with $0<q<1$ and $B_j>0$. If $G_\nu$ is algebraic, its degree over $\mathbb C(z)$ is at most $2$.
+\end{thm}
+\begin{proof}
+Clear denominators as above, this time in $y=q^k$. The rational functions are regular at $0$ by boundedness. With $d(0)=1$, $M(0,z)=T(z)$ the result is
+\[
+ (I-vT)U_Y=W_Y(v,z)+\sum_{j=1}^l
+ \left(vM_j(z)-q^{-j}d_j I\right)U_Y(q^jv,z),
+\]
+where $M_j,d_j$ are the coefficients in $y$ and $W_Y$ is polynomial. The formula continues $U_Y$ by enlarging disks, with possible poles only at
+\[
+ 1-q^jv\Delta(z)+q^{2j}v^2 D=0,\qquad j\geq0.
+\]
+The functions are jointly meromorphic for finite $v,z$, since on any compact set only finitely many steps are needed.
+
+For $z$ positive and sufficiently large, the small root $r$ of the equation with $j=0$ is a simple pole of the first entry of $U_P$ by the radius argument of Lemma~\ref{roots}. Its residue gives
+\[
+ G_\nu(z)=
+ \left.\frac{[(1-\Delta v+Dv^2)U_Q]_1}
+ {[(1-\Delta v+Dv^2)U_P]_1}\right|_{v=r},
+\]
+where both entries are restricted after multiplication. This quotient is meromorphic on the two-sheeted curve of the roots over the finite $z$-plane. Indeed the remaining possible pole curves for $j>0$ meet it only in isolated points, locally finitely many. Hence analytic continuation of the algebraic germ gives at most $2$ values over a generic point, proving the result.
+\end{proof}
+
+We will apply both arguments to algebraic Cauchy transforms. In that case the positivity of all $B_j$ is automatic whenever the limits exist and the support is infinite. Otherwise Lemma~\ref{edges} leaves only finitely many essential spectrum points. Outside these the measure consists of isolated atoms, giving poles of $G_\nu$. An algebraic function has only finitely many poles, a contradiction.
+
+For $p=2$ and $A_0=A_1=0$ the determinant is
+\[
+ 1-(z^2-B_0-B_1)v+B_0B_1 v^2.
+\]
+The roots can coalesce at $\pm(\sqrt{B_0}+\sqrt{B_1})$ or $\pm(\sqrt{B_0}-\sqrt{B_1})$. For $B_0=B_1$ this allows an interior branch point at $0$, as in Section 5.
+
+We apply these results to rational inverse Cauchy transforms. For rational $R$-transforms in general see Mlotkowski \cite{rational}.
+
+\begin{thm}\label{free}
+Suppose a compact law of positive variance has inverse Cauchy transform
+\[
+ K(w)=\frac1w+c_0+vw+\sum_{j=1}^m\frac{\lambda_j s_j}{1-s_jw}
+\]
+with $c_0\in\mathbb R$, $v\geq0$, distinct real $s_j\ne0$ and $\lambda_j>0$. If both Jacobi parameters are eventually rational in $n$, or both eventually rational in $q^n$ for some $0<q<1$, then $m+1_{v>0}=1$. Conversely, in these cases both tails are constant.
+\end{thm}
+\begin{proof}
+The mean is $c=c_0+\sum_j\lambda_j s_j$. Write the canonical measure as
+\[
+ \sigma=v\delta_0+\sum_{j=1}^m\lambda_j s_j^2\delta_{s_j}
+ =\sum_{i=1}^d v_i\delta_{x_i},\qquad d=m+1_{v>0},
+\]
+where $x_i$ are distinct and $v_i>0$. Putting $u=1/w$ gives
+\[
+ H(u)=K(1/u)=u+c+\sum_{i=1}^d\frac{v_i}{u-x_i}.
+\]
+This rational function has $d+1$ simple poles, including infinity. Its inverse branches are permuted transitively by continuation, since removing the preimages of the branch values leaves the sphere connected. Thus $1/G$ and $G$ have degree $d+1$ and the law has infinite support. Compactness and rationality give limits for $a_n,b_n$, with $\lim b_n>0$ by the observation after Theorem~\ref{geometric}.
+
+For rationality in $q^n$, Theorem~\ref{geometric} gives $d=1$. For rationality in $n$, Lemma~\ref{roots} with $p=1$ allows at most 2 finite branch values. Indeed we can reach any sheet by a path avoiding the branch values and the 2 candidate endpoints. A branch elsewhere would prevent meromorphic continuation of that sheet. Infinity is unramified since all poles are simple.
+
+A rational map of degree $d+1$ has total ramification $2d$ by Riemann-Hurwitz, and at most $d$ over any one value. Thus both values must be totally ramified. But on the interval to the right of the largest $x_i$ the derivative
+\[
+ H'(u)=1-\sum_i\frac{v_i}{(u-x_i)^2}
+\]
+increases from $-\infty$ to $1$, with strictly positive derivative. Its zero has local degree $2$. We conclude that $d+1=2$. Proposition~\ref{rank} gives both converse implications.
+\end{proof}
+
+In particular, by Theorems~\ref{class} and \ref{free}, the laws $p_t^2,\pi_t^2$ lie outside both Askey schemes for every $t>0$, even after affine changes.
+
+The diagonal alone does not suffice. In an example due to Claude, $\sigma=v(\delta_0+\delta_s)$ with $v>0$ and $s\ne0$. Thus
+\[
+ H(u)=u+c+\frac vu+\frac v{u-s},\qquad H(u)+H(s-u)=s+2c .
+\]
+Hence $F=1/G$ satisfies $F(s+2c-z)=s-F(z)$. Deleting the first row and column gives a law with Cauchy transform $G_1$, where $F(z)=z-c-2vG_1(z)$. Thus
+\[
+ G_1(s+2c-z)=-G_1(z).
+\]
+The new law is symmetric about $c+s/2$. Thus $a_0=c$ and $a_n=c+s/2$ for $n\geq1$, while $b_n$ fails both tests by Theorem~\ref{free}. Whether the hypothesis on $b_n$ alone suffices remains open.
+
+For $\pi_t^2$ the failure of eventual constancy was proved by Hinz and Mlotkowski \cite{hm} in an example suggested by Obata, with $\lambda=t/2$. At $t=1$ the explicit formulas suggest separating even and odd degrees.
+
+\section{The free Bessel law and associated Jacobi polynomials}
+
+Let $X$ have the symmetric free Bessel law $\pi_t^2$, with $t>0$. We have
+\[
+ K(w)=\frac1w+\frac{tw}{1-w^2},\qquad
+ H(u)=u+\frac{tu}{u^2-1}.
+\]
+Thus $G_X$ has degree $3$. At $t=1$ the even moments count ternary trees. For any $t$ we can study $Y=X^2$.
+
+Taking $b_0=0$ and applying the symmetric recurrence twice on even degrees gives
+\[
+ a_n(Y)=b_{2n}+b_{2n+1},\qquad b_n(Y)=b_{2n}b_{2n-1}\quad(n\geq1),
+ \qquad a_0(Y)=b_1 .
+\]
+Rationality on residue classes passes to the square. For example, rationality separately on even and odd degrees gives an ordinary rational recurrence for $Y$.
+
+The crucial point here is that a branch need not be visible on the physical sheet. A pole on this sheet can coexist with a branch on the other sheets.
+
+\begin{prop}\label{square}
+For $M(z)=zG_Y(z)$ we have
+\[
+ z=L(M),\qquad L(y)=\frac{y^2(y+t-1)}{y-1}.
+\]
+For $0<t<1$ the point $0$ is an isolated atom of $Y$ of mass $1-t$, and a branch value on other sheets. For $t>1$ there is a strictly negative branch value.
+\end{prop}
+\begin{proof}
+By symmetry $M(z)=\sqrt z G_X(\sqrt z)$. Writing $w=G_X(\sqrt z)$ gives $M=1+tw^2/(1-w^2)$ and $z=M^2/w^2$. This gives the formula.
+
+For $t<1$ the physical inverse travels from $1$ to $1-t$ along $-\infty<z<0$ since $-L(y)=y^2(y+t-1)/(1-y)$ increases from $0$ to infinity on $(1-t,1)$. Since $L'(1-t)\ne0$, $G_Y$ continues across $0$ with just a simple pole of residue $1-t$ and real values on the punctured real interval. Stieltjes inversion gives the isolation. On the other hand $L$ has a double zero at $y=0$. For $t>1$ the function $L$ vanishes at both ends of $(1-t,0)$ and is negative inside, giving a negative critical value. All sheets are reached by continuation as in Theorem~\ref{free}.
+\end{proof}
+
+The spectral test of Section 4 now applies to the square.
+
+\begin{thm}\label{period}
+Let $t>0$ and let $p\geq1$ be an integer. The monic coefficients $b_{pk+j}$ of $\pi_t^2$ are eventually rational in $k$ for every $0\leq j<p$ exactly when $p$ is even and $t=1$. They cannot all be eventually rational in $q^k$ for any $0<q<1$. At $t=1$ the even and odd polynomials in the squared variable are respectively co-recursive associated Jacobi and associated Jacobi polynomials.
+\end{thm}
+\begin{proof}
+The geometric assertion follows at once from degree $3$ and Theorem~\ref{geometric}. For ordinary rationality apply Lemmas~\ref{edges} and \ref{roots} to $Y$. The limits exist as before, and $G_Y$ has degree $3$ by Proposition~\ref{square}. All finite branch values must lie in the essential spectrum of $Y$. The isolated point for $t<1$ and the negative point for $t>1$ are both impossible.
+
+At $t=1$ return to $X$. Since $H(u)=u^3/(u^2-1)$, the origin is a branch value. If $p$ is odd, at $z=0$ each limiting transfer matrix is anti-diagonal by symmetry, so that $\Delta(0)=0$ and $0\notin\mathcal E$. This contradicts Lemma~\ref{roots}. For even $p$ the formula in Proposition~\ref{parity} proves sufficiency. The polynomial identifications are given in Theorem~\ref{assoc} below.
+\end{proof}
+
+We recall the computation of \cite{gram}, settling the prediction of \cite{bc}.
+
+\begin{prop}\label{parity}
+At time $1$ we have
+\[
+ b_j=
+ \begin{cases}
+ \displaystyle\frac{3(3j-1)(3j+2)}{4(2j-1)(2j+1)}&j\ {\rm even},\\[4pt]
+ \displaystyle\frac{3(3j-2)(3j+1)}{4(2j-1)(2j+1)}&j\ {\rm odd},
+ \end{cases}
+\]
+for the monic recurrence of the symmetric free Bessel law, with $j\geq1$.
+\end{prop}
+\begin{proof}
+The series $R(z)=M(1/z)$ satisfies $R=1+zR^3$. By the continued fraction of Tamm, in the form given by Gessel and Xin \cite{gx}, we have
+\[
+ R(z)=\frac{{}_2F_1(2/3,4/3;3/2;27z/4)}
+ {{}_2F_1(2/3,1/3;1/2;27z/4)}.
+\]
+For the ratio with parameters $(a,b+1;c+1)$ above and $(a,b;c)$ below at argument $dz$, Gauss's fraction has successive numerators $l_j z$ in $1/(1-l_1z/(1-l_2z/\ldots))$, with
+\[
+ l_{2h-1}=d\,\frac{(a+h-1)(c-b+h-1)}{(c+2h-2)(c+2h-1)},\qquad
+ l_{2h}=d\,\frac{(b+h)(c-a+h)}{(c+2h-1)(c+2h)}.
+\]
+Substitute $(a,b,c,d)=(2/3,1/3,1/2,27/4)$. Since $X$ has series $R(z^2)$ we get $b_j=l_j$.
+\end{proof}
+
+We next identify the even and odd polynomials in the squared variable. We use the shifted Jacobi weight $y^\alpha(1-y)^\beta$ on $[0,1]$ and write
+\[
+ A(u)=\frac{(u+\alpha+1)(u+\alpha+\beta+1)}
+ {(2u+\alpha+\beta+1)(2u+\alpha+\beta+2)},\qquad
+ C(u)=\frac{u(u+\beta)}{(2u+\alpha+\beta)(2u+\alpha+\beta+1)}.
+\]
+The usual monic Jacobi recurrence has diagonal $A(n)+C(n)$ and lower coefficient $A(n-1)C(n)$. We associate with index $r$ by using $n+r$ throughout these formulas. A co-recursive modification changes just the first diagonal. See Letessier \cite{let} and Wimp \cite{wimp}. The recurrence convention fixes the parameters, since the same coefficients can have several presentations.
+
+\begin{thm}\label{assoc}
+Let $X\sim\pi_1^2$, $Z=4X^2/27$, and denote the law of $Z$ by $\eta$. In the preceding convention the Jacobi systems are given by
+\[
+\renewcommand{\arraystretch}{1.2}
+\begin{array}{|c|c|c|c|c|}\hline
+\text{Measure}&\alpha&\beta&r&\text{Addition to the first diagonal}\\ \hline
+\eta&-2/3&-1/2&1/3&-2/9\\ \hline
+y\,d\eta(y)/E(Z)&-1/3&-1/2&2/3&0\\ \hline
+\end{array}
+\]
+and give the even and odd polynomials respectively, after taking out the factor $x$ in the odd case.
+\end{thm}
+\begin{proof}
+Scale $X$ by $2/\sqrt{27}$ and put $l_j=4b_j/27$ for $j\geq1$, $l_0=0$. On substituting the first row in $A,C$ we find
+\[
+ A(n+r)=l_{2n+1},\qquad C(n+r)=l_{2n}\quad(n\geq1),
+\]
+with $A(r)=l_1$ and $C(r)=2/9$. Contraction on even degrees thus requires precisely the stated subtraction. For the second row we have
+\[
+ A(n+r)=l_{2n+2},\qquad C(n+r)=l_{2n+1}\qquad(n\geq0).
+\]
+On odd degrees the diagonal is $l_{2n+1}+l_{2n+2}$ and the lower coefficient is $l_{2n}l_{2n+1}$ for $n\geq1$. This proves the claimed identification, since the inner product of $xP(x^2)$ and $xQ(x^2)$ uses the extra weight $x^2$.
+\end{proof}
+
+Thus the identification with Jacobi polynomials involves squaring the variable, shifting the recurrence index and correcting one entry. For instance $E(Z)=4/27$, whereas the uncorrected first row would have mean $10/27$. Theorem~\ref{period} shows that there can be no description by these same operations at any other time if it requires rational coefficients for both parities of the original recurrence.
+
+There is also a simple check on the square itself. Its ordinary moments before scaling are $\binom{3n}{n}/(2n+1)$. Their ratios give
+\[
+ \frac{E(Z^{n+1})}{E(Z^n)}=
+ \frac{(n+1/3)(n+2/3)}{(n+1)(n+3/2)}.
+\]
+This is the Fuss-Catalan case of the Mellin convolution formulas for Raney laws of Mlotkowski, Penson and Zyczkowski \cite{raney}. Thus $Z$ is the product of independent beta variables of parameters $(1/3,2/3)$ and $(2/3,5/6)$, by compact moment determinacy. It cannot be a single beta variable on $[0,1]$ since neither numerator factor cancels. Its support is the whole interval by the same product representation.
+
+\section{Easy liberations of the reflection group}
+
+Let $P_{even}$ consist of the partitions with all blocks of even size and $NC_{even}$ of the noncrossing ones. The orthogonal easy families $H_N\subset G_N\subset H_N^+$ correspond to the categories
+\[
+ NC_{even}\subset D\subset P_{even}.
+\]
+At $t=1$ the numbers $|D(k)|$ are the limiting character moments. The argument works with weights $t^{|\rho|}$ as well, even when the intermediate laws do not arise from Bercovici-Pata.
+
+Our first obstruction uses only an atom and a growth bound.
+
+\begin{lem}\label{atom}
+Let $X$ have a symmetric law of unbounded support with an atom at zero and $\|X\|_{2n}=O(n)$. Then $b_n$ cannot be eventually rational in $n,q^n$ for any $0<q<1$.
+\end{lem}
+\begin{proof}
+As in Section 2, the product bound $h_n\leq\|X\|_{2n}^{2n}$ excludes exponential increase. Bounded $b_n$ would imply bounded support since the diagonal vanishes. Hence rationality forces $b_n\sim C n^r$ with $r=1,2$. Keeping one more term in the rational functions gives
+\[
+ b_n=Cn^r(1+c/n+O(n^{-2})).
+\]
+At zero the recurrence and the norm formula now give
+\[
+ \frac{P_{2k}(0)^2}{h_{2k}}=\prod_{j=1}^k\frac{b_{2j-1}}{b_{2j}}
+ \asymp k^{-r/2}.
+\]
+Indeed the logarithms of the ratios are $-r/(2j)+O(j^{-2})$. The sum diverges, whereas Bessel's inequality applied to the indicator of the atom bounds it by $1/P(X=0)$.
+\end{proof}
+
+For the second obstruction we use the Poisson moments
+\[
+ B_n(t)=\sum_{\rho\in P(n)}t^{|\rho|}
+\]
+and the Catalan numbers $C_n$. In the notation of \cite{gram} the diamond categories $D_s$, $2\leq s\leq\infty$, consist of closed walks on trees, with blocks recording equal unoriented edges. For finite $s$ the maximum distance between vertices visited in alternating cyclic order must be at most $s$.
+
+\begin{prop}\label{stars}
+For every $2\leq s\leq\infty$ and $t>0$ the diamond moments satisfy
+\[
+ B_n(t)\leq\sum_{\rho\in D_s(2n)}t^{|\rho|}\leq C_n B_n(t)
+\]
+for every $n\geq1$.
+\end{prop}
+\begin{proof}
+For the lower bound, double each point of a partition of $n$ into 2 adjacent points of its block. This is a walk on a star, one excursion per doubled point and one leaf per block. The diameter is at most $2$, so even $D_2$ contains it.
+
+For the upper bound, root the tree at the initial vertex. Distances from the root form a Dyck path. Partition the $n$ up steps according to equality of edges. This information recovers the original partition, since a down step uses the edge of its matching up step. The encoding is injective and preserves the number of blocks. Summation gives the result.
+\end{proof}
+
+In particular the $2n$th root of the diamond moment has order $\sqrt{n/\log n}$, uniformly in $s$ at each fixed $t$. This follows from the Poisson estimate of Lemma~\ref{growth}, using monotonicity of norms between even orders, and $C_n\leq4^n$.
+
+\begin{thm}\label{interval}
+For any orthogonal easy category $NC_{even}\subset D\subset P_{even}$ and $t>0$, the sequence
+\[
+ m_k=\sum_{\rho\in D(k)}t^{|\rho|}
+\]
+is outside both the ordinary and basic Askey schemes, even after affine changes. In particular at $t=1$ this holds for the limiting main character of every orthogonal easy family $H_N\subset G_N\subset H_N^+$.
+\end{thm}
+\begin{proof}
+By the classification of Raum and Weber \cite{rw} we have the group-theoretical case, the diamond series of Proposition~\ref{stars}, and $NC_{even}$. In the last case this is Theorem~\ref{free}.
+
+In the group-theoretical case we use the reflection character formula of \cite{crossing,gram}. With $N$ Poisson of mean $t$ and $g_i$ the distinguished group generators, take the mixture of the canonical trace laws of
+\[
+ X_N=g_1+\ldots+g_N .
+\]
+Indeed for fixed $N=m$, each admissible partition with $b$ blocks gives $m(m-1)\ldots(m-b+1)$ injective labelings returning to the identity. Poisson averaging gives $t^b$. Since $D\subset P_{even}$, the law is symmetric and the generators are distinct involutions. The empty sum gives mass at least $e^{-t}$ at zero. Also $\|X_m\|\leq m$ while the tracial second moment is $m$, so the mixture has unbounded support and its $2n$-norm is at most the $2n$-norm of $N$. The exponential moments ensure determinacy. Lemma~\ref{atom} applies.
+
+Finally suppose a diamond sequence comes from an Askey law. It is symmetric by determinacy, which follows from the moment bound, and has unbounded support. The inequality
+\[
+ (b_1\ldots b_n)^{1/(2n)}\leq m_{2n}^{1/(2n)}
+ =O\left(\sqrt{n/\log n}\right)
+\]
+rules out $b_n\sim Cn^r$ for every integer $r\geq1$ and also exponential increase. As bounded coefficients are impossible, even eventual rationality in $n,q^n$ is excluded.
+\end{proof}
+
+This proof separates $H_N^{[\infty]}$ from $H_N^+$. In the former we have a Poisson number of free reflections, including the empty sum, as in \cite{crossing}. In the latter we have a free compound Poisson law and at time $1$ the origin is a cubic branch point. The 2 laws thus lie outside the Askey scheme for different reasons.
+
+\section{Restricted crossings and the Askey-Wilson test}
+
+We next interpolate between the classical and free laws by weighting crossings. For a partition $\rho$ of $1,\ldots,k$ draw the arcs joining consecutive points of each block in increasing order. Count pairs of arcs $(a,b),(c,d)$ with $a<c<b<d$ and denote this number by $rc(\rho)$. Put
+\[
+ m_k(q)=\sum_{\rho\in D(k)}q^{rc(\rho)}t^{|\rho|},\qquad 0\leq q\leq1,
+\]
+with $0^0=1$, $t>0$ and $D$ one of the $4$ categories of Section 1. We denote the law for $D=P_{even}$ by $\nu_{qt}$. At $q=0$ only noncrossing diagrams remain. Since crossings depend on the linear order, we interpolate laws without assuming that the weights define easy quantum groups.
+
+For crossings of partitions see Biane \cite{biane}. We follow the restricted-crossing construction of Anshelevich \cite{ans}, as in \cite{lil}. We recall the representation in the finite-dimensional case. Use the $q$-Fock space of Bozejko and Speicher \cite{bs} on $L^2(\sigma)$, with vacuum $\Omega$, vector $\xi=1$ and operator $M$ of multiplication by the coordinate. The vacuum law is that of
+\[
+ cI+a^*(\xi)+a(\xi)+p(M).
+\]
+Here creation adds $\xi$ on the left. Annihilation removes the $i$th letter $\eta_i$ with coefficient $q^{i-1}\langle\eta_i,\xi\rangle$, and the gauge $p(M)$ brings $M\eta_i$ to the front with coefficient $q^{i-1}$, removing the original letter. We can work over the reals. The tensor inner product sums over permutations with weight $q$ raised to the number of inversions.
+
+Opening, continuing and closing a block gives $\langle M^{k-2}\xi,\xi\rangle$ for a block of size $k\geq2$. Each letter passed accounts for a restricted crossing. This proves the formula by expansion, including the singleton weight $c$. Positivity follows from the $q$-Fock construction, and for $q<1$ we have bounded operators since the gauge is a finite sum of products of bounded creations and annihilations. For every monic polynomial of degree $n$ its top tensor on the vacuum is $\xi^{\otimes n}$. Thus
+\[
+ h_n\geq t^n[n]_q!,\qquad [n]_q=1+q+\ldots+q^{n-1},\qquad
+ [n]_q!=\prod_{i=1}^n[i]_q .
+\]
+In particular all the Hankel determinants used below are strictly positive. The resulting compact law for $q<1$ cannot have support consisting of a sequence converging to one point with finitely many extra points. In that case subtracting the limit point from the Jacobi matrix would give a compact operator, forcing $b_n\to0$.
+
+\begin{prop}\label{qrank}
+For canonical measure $t\delta_s$ the restricted-crossing law has coefficients
+\[
+ a_n=c+s[n]_q,\qquad b_n=t[n]_q
+\]
+with $[0]_q=0$. Thus $O_N,B_N$ give continuous $q$-Hermite and $S_N$ gives continuous big $q$-Hermite, up to affine changes, for $0\leq q<1$.
+\end{prop}
+\begin{proof}
+The subspace in degree $n$ is spanned by $\xi^{\otimes n}$. Creation, annihilation and the gauge have coefficients $1,t[n]_q,s[n]_q$ respectively. For the identification write
+\[
+ x=c+\frac{s}{1-q}+\sqrt{\frac{t}{1-q}}\,y.
+\]
+In $y$ the diagonal is $-sq^n/\sqrt{t(1-q)}$ and the lower coefficient is $1-q^n$. This is continuous big $q$-Hermite in the variable $2\cos\theta$, including the case $s=0$.
+\end{proof}
+
+One can see the converse directly on the second level. For any of the finite canonical measures above, write $\rho=\sigma/t$ and $s=\int x\,d\rho(x)$. After centering the field, its square on the vacuum is
+\[
+ t\Omega+M\xi+\xi\otimes\xi.
+\]
+The monic quadratic subtracts the vacuum component and the projection of $M\xi$ onto $\xi$. Thus
+\[
+ h_2=t^2[2]_q+t\,Var(\rho),\qquad b_2=t[2]_q+Var(\rho).
+\]
+Equality in the top tensor bound at degree $2$ is equivalent to having only one point in the canonical measure. In particular the excess for the hyperoctahedral group is exactly $1$, independently of $q$ and $t$.
+
+For the hyperoctahedral group the quadratic already involves 2 letters. Write $e$ for the constant function $1$ and $f$ for the sign function, so $Me=f$ and $Mf=e$. With $X$ the field we have
+\[
+ P_1(X)\Omega=e,\qquad P_2(X)\Omega=e\otimes e+f,
+\]
+and a second application of the recurrence gives
+\[
+ P_3(X)\Omega=e\otimes e\otimes e+(1+q)f\otimes e+e\otimes f .
+\]
+The 2 tensors of length $2$ have squared norms $t^2$ and scalar product $qt^2$. Thus
+\[
+ h_3=t^3[2]_q[3]_q+t^2(2+4q+3q^2).
+\]
+Dividing by $h_2$ gives the formula for $b_3$ below without any enumeration of partitions.
+
+For the $q$-Poisson law of $S_N$, see Anshelevich \cite{anslin} and Saitoh and Yoshida \cite{syq}. The polynomials are also the Al-Salam-Chihara $q$-Charlier polynomials of Kim, Stanton and Zeng \cite{ksz}. Atoms must be allowed, since the big $q$-Hermite parameter can have modulus greater than $1$. For $H_N$ the gauge sends $\xi$ to the sign function, so the one-dimensional calculation no longer applies.
+
+There is another role for the hyperoctahedral group in this subject. Using Coxeter groups of type B in the Fock inner product, Bozejko, Ejsmont and Hasebe \cite{beh} obtain $q$-Meixner-Pollaczek polynomials. Here the group enters through the allowed blocks, and we keep the ordinary $q$-Fock inner product.
+
+The characterizations of free Meixner laws by Bozejko and Bryc \cite{bb} and Bozejko and Demni \cite{bd} concern regression and generating functions. They explain the role of the constant tails at the free endpoint. To test the full Askey-Wilson family in the interior we need more coefficients.
+
+We first consider the ordinary scheme for the entire interpolation. Recall that $\nu_{qt}$ uses all even partitions. For the hyperoctahedral law the first coefficients are
+\[
+ b_1=t,\qquad b_2=U=1+(1+q)t,\qquad
+ b_3=t[3]_q+\frac{t(1+q)(1+2q)}{U}.
+\]
+Equivalently, counting the partitions gives $m_2=t$, $m_4=t+(2+q)t^2$ and
+\[
+ m_6=t+(6+6q+3q^2)t^2+(5+6q+3q^2+q^3)t^3.
+\]
+These 3 moments suffice for the comparison with the ordinary scheme.
+
+The large-time limit helps explain why this test is sensitive to the order of the moments. For fixed $q<1$ and $t\to\infty$, scaling by $1/\sqrt t$ retains precisely the pairings, since each other even partition of $2n$ has at most $n-1$ blocks. Thus the law of the even partitions approaches continuous $q$-Hermite. At finite time the first correction is already visible in degree $2$.
+
+\begin{prop}\label{ordinary}
+For $0\leq q<1$ and $t>0$ the polynomials of $\nu_{qt}$ do not occur in the ordinary Askey scheme, even up to an affine change of variable.
+\end{prop}
+\begin{proof}
+By compactness and infinite support the only candidate in the ordinary scheme is Jacobi, by the list in \cite{kls}. Symmetry forces the ultraspherical weight proportional to $(1-x^2)^{\lambda-1/2}$ after rescaling, with $\lambda>-1/2$. If the variance is $t$, its recurrence has
+\[
+ \frac{B_2}t=\frac{2\lambda+1}{\lambda+2},\qquad
+ \frac{B_3}t=\frac{3(\lambda+1)^2}{(\lambda+2)(\lambda+3)} .
+\]
+The first ratio is strictly below $2$. Thus matching $b_2$ requires $u=(1-q)t-1>0$, and $\lambda+2=3t/u$. Substitution gives
+\[
+ B_3-b_3=\frac{(1-q)\big[(q^2+q)u^3+(1+2q-q^2)u^2+
+ (9+8q-2q^2)u+9+6q\big]}{((4-q)u+3)((1+q)u+2)}>0.
+\]
+This excludes the last candidate.
+\end{proof}
+
+We now turn to the basic scheme. We use the infinite Askey-Wilson recurrence at base $0<r<1$, with finite parameters closed under conjugation, positive lower coefficients, and product outside $\{r^{-k}:k\geq0\}$. This includes the usual continuous systems with their admissible discrete masses, and zero parameters. We use $r$ for the base to keep track of the comparison with $q$.
+
+In particular we can perform the comparison entirely with the recurrence. This avoids having to decide in advance which atoms are present. The general formula for the diagonal is especially useful here since the center of the affine change is initially unknown.
+
+\begin{lem}\label{awform}
+If the first $4$ diagonal coefficients of an affine Askey-Wilson law vanish, then the law is symmetric about zero. We have parameters $a,-a,b,-b$ and
+\[
+ \frac{b_n}{[n]_r}=
+ \frac{(C+D u+CPu^2)(1-Pu/r)}
+ {(1-Pu^2/r)(1-Pu^2 r)},\qquad u=r^{n-1},
+\]
+where $P=a^2b^2<1$, $C>0$ and $D=C(a^2+b^2)$. At $n=1$ cancel the common factor first.
+\end{lem}
+\begin{proof}
+Let $e_j$ be the elementary symmetric functions of the 4 parameters. In the monic variable $2\cos\theta$ the sum of the first $n$ diagonals is
+\[
+ [n]_r\frac{e_1-r^{n-1}e_3}{1-r^{2n-2}e_4},
+\]
+by telescoping the recurrence of Koornwinder \cite{koon}. If the first $4$ diagonals vanish after an affine change, the displayed sums before this change are $nh$ for $n=1,2,3,4$ and some $h$. Clearing the denominators gives a homogeneous linear system on $(e_1,e_3,h,he_4)$ with rows
+\[
+ \left([n]_r,-[n]_r r^{n-1},-n,nr^{2n-2}\right),\qquad n=1,2,3,4.
+\]
+Its determinant is $r(r-1)^6(r+1)^4$. Thus $h=e_1=e_3=0$. All diagonals vanish, giving symmetry by compactness, and the polynomial of the 4 parameters is even. For the lower coefficient in that recurrence the 4 mixed pair products contribute $(1-Pu^2)^2$, cancelling the same factor below. The remaining factors give the formula, with $C$ absorbing $1-r$ and the squared scale.
+
+Write $N(u)=1+(D/C)u+Pu^2$ and $v_j=b_j/[j]_r$. To prove $P<1$, suppose first that $1<P<1/r$. Positivity of $v_1$ gives $N(1)>0$ and
+\[
+ N(u)=(1-u)(1-Pu)+uN(1)
+\]
+gives $N(r)>0$, contrary to $v_2>0$. If $r^{-m}<P<r^{-m-1}$ with $m\geq1$, the signs in $v_1,v_{m+2}$ force $N(1),N(r^{m+1})<0$. Choose $n$ with $2n-3\leq m<2n-1$. Then $v_n>0$ forces $N(r^{n-1})>0$, contrary to convexity.
+\end{proof}
+
+We now have only 3 unknowns at a fixed base. The first 2 lower coefficients give linear equations for $C,D$. It will be important to eliminate $t$ before $P$ in the remaining equations.
+
+\begin{thm}\label{matching}
+For every $0<q<1$ and $t>0$, no affine Askey-Wilson law at base $q$ has the same moments as $\nu_{qt}$ through order $8$. The order $8$ is optimal as a uniform bound.
+\end{thm}
+\begin{proof}
+Matching moments through order $7$ already gives the same first $4$ diagonals, since $a_j=h_j^{-1}\int xP_j(x)^2\,d\nu(x)$ uses moments through order $2j+1$. Take $r=q$ in Lemma~\ref{awform} and denote the proposed lower coefficient by $B_n$. Equate $B_1,B_2$ to $t,U$ and solve these 2 linear equations for $C,D$. For the equations divided by $[n]_q$ the determinant is
+\[
+ \frac{(q-1)(1-P)}{(1-Pq)(1-Pq^3)}.
+\]
+Indeed in the second row there is a factor $(1-P)/((1-Pq)(1-Pq^3))$, and the first row is $(1+P,1)/(1-Pq)$. The determinant is nonzero throughout the specified range.
+
+For $j=3,4$ let $F_j$ be the numerator in lowest terms over $\mathbb Q[P,t,q]$ of
+\[
+ B_j-\frac{H_{j-1}H_{j+1}}{H_j^2}
+\]
+after this substitution. Here $H_j$ denotes the Hankel determinant of size $j$ for $\nu_{qt}$, computed from the restricted crossings of even partitions, with counts $1,1,4,31,379$ at orders $0,2,4,6,8$. All original denominators are nonzero by positivity and the parameter restrictions. Thus $F_3=F_4=0$. Their respective degrees in $P,t,q$ are $(2,2,8)$ and $(3,3,19)$.
+
+We eliminate the time first. At $P=0$ the degrees in $t$ drop. Setting $P=0$ before taking the resultant gives, up to a nonzero constant,
+\[
+ q^2(q^2-1)^2(2q+1)(2q^4+4q^3+7q^2+6q+2),
+\]
+excluding this case. In general we obtain
+\[
+ Res_t(F_3,F_4)=(2q+1)(q^2+q+1)^2(q^2-1)^6P(P-1)^2(Pq^5-1)^3G(P,q),
+\]
+up to a nonzero constant, where $G$ has degrees $(6,26)$ in $P,q$. Since $P<1$ we must have $G(P,q)=0$.
+
+The number of real roots of this sextic below $1$ is constant for $0<q<1$. Indeed the leading coefficient, $G(1,q)$ and the discriminant in $P$ have degrees $26,19,226$ in $q$, and none vanishes. Here are the details of the sign check. For a polynomial $f$ of degree $d$ on $(a/N,b/N)$ we form
+\[
+ (N(1+x))^d f\left(\frac{a+bx}{N(1+x)}\right).
+\]
+All its nonzero coefficients have the same sign for the first $2$ polynomials on $(0,1)$, and for the discriminant on $(0,49/50)$ and $(49/50,1)$. The discriminant is nonzero also at $49/50$. These integer polynomial checks are given in \texttt{check\_order8.py}.
+
+At $q=1/2$ the Sturm sequence starting with the monic sextic and its derivative has signs
+\[
+ (+,-,+,+,-,+,+)\quad\text{at }-\infty,\qquad
+ (+,+,-,+,+,-,+)\quad\text{at }1.
+\]
+There are $4$ variations at both ends, hence no root below $1$. This proves the exclusion.
+
+Finally take $q=1/2$, $t=14/3$ and the Askey-Wilson parameters $0,0,\pm i\sqrt{2}/3$ at the same base. With scale chosen so that $C=6$ we have $P=0$ and $D=-4/3$. The first $3$ lower coefficients in both recurrences are $14/3,8,119/12$. By symmetry this gives agreement through order $7$.
+\end{proof}
+
+We can now compare all 4 laws with the 2 schemes.
+
+\begin{thm}\label{comparison}
+For $0<q<1$ and $t>0$ the restricted-crossing laws of $O_N,B_N$ are affine continuous $q$-Hermite laws, and that of $S_N$ is affine continuous big $q$-Hermite. The law $\nu_{qt}$ of $H_N$ lies outside the ordinary scheme and the basic scheme at base $q$. For the Askey-Wilson family at this base, moments through order $8$ suffice and this order is optimal.
+\end{thm}
+\begin{proof}
+By Propositions~\ref{qrank} and \ref{ordinary} only the basic scheme remains. In \cite{kls} we need compact infinite support. The tensor estimate excludes a single accumulation point, ruling out big and little $q$-Jacobi and $q$-Laguerre, alternative $q$-Charlier, Al-Salam-Carlitz I and discrete $q$-Hermite I. The remaining systems are Askey-Wilson and its specializations, including continuous dual $q$-Hahn, continuous $q$-Hahn, Al-Salam-Chihara, $q$-Meixner-Pollaczek, continuous $q$-Jacobi and $q$-Laguerre and both continuous $q$-Hermite families. For continuous $q$-Hahn absorb the angle shift in the parameters and use the shifted cosine. Theorem~\ref{matching} gives the exclusion and the optimal order.
+\end{proof}
+
+\section{Changing the base}
+
+We let $r$ vary independently of $q$. The range $0<t\leq1$ corresponds to truncated characters.
+
+Put $V=(1+q)[3]_qt+3q^2+4q+2$, so $b_3=tV/U$. The next coefficient is
+\[
+ b_4=\frac W{UV},\qquad W=(1+q)(w_3t^3+w_2t^2+w_1t+w_0),
+\]
+where counting the even partitions of $8$ points gives
+\begin{align*}
+ w_3&=(1+q)^2(1+q^2)[3]_q,\\
+ w_2&=7q^5+17q^4+23q^3+21q^2+12q+4,\\
+ w_1&=q^5+9q^4+14q^3+16q^2+10q+4,\\
+ w_0&=q^4+2q^3+7q^2+6q+2 .
+\end{align*}
+Indeed $b_1b_2b_3b_4=m_8-(b_1+b_2+b_3)m_6+b_1b_3m_4$ by orthogonality of $P_4$. This computation is verified in \texttt{check\_bessel.py}.
+
+\begin{lem}\label{other}
+Put $J_j=[j]_r$, $w=(1-r)/(1-P)$ and $L_j=r^j+J_jw$. For an affine Askey-Wilson match through order $8$ we must have $w>0$ and $F=G=0$, where
+\begin{align*}
+ F&=J_3 L_1(L_2 U-rt)U-L_5tV,\\
+ G&=J_3 L_1L_7 W-(1+r)^2(1+r^2)L_2 L_4 tV^2
+       +r(1+r^2)J_3 L_2 L_1^2 U^2 V .
+\end{align*}
+Conversely these equations suffice if the parameters obtained below are admissible.
+\end{lem}
+\begin{proof}
+By Lemma~\ref{awform}, $P<1$, $w>0$ and $L_j=(1-Pr^j)/(1-P)$. Solving $B_1=t$, $B_2=U$ gives
+\[
+ C=\frac{UL_3-r(1+r)t}{1-r^2},\qquad D=t(1-Pr)-C(1+P).
+\]
+Thus $L_5 B_3=J_3 L_1(L_2 U-rt)$. Also eliminating $C,D$ between $B_2,B_3,B_4$ in Lemma~\ref{awform} gives
+\[
+ J_3 L_1L_7 B_4=(1+r)^2(1+r^2)L_2 L_4 B_3-r(1+r^2)J_3 L_2 L_1^2 B_2 .
+\]
+These $2$ identities follow by substitution. Since all $L_j$ are positive they give exactly the claimed equations. For the converse use $P=1-(1-r)/w$ and take $a^2,b^2$ to be the roots of $z^2-(D/C)z+P$. Symmetry gives all odd moments.
+\end{proof}
+
+We apply these equations first to the range of times containing the truncated characters.
+
+\begin{thm}\label{range}
+For $0\leq q\leq1$ and $0<t\leq69/10$, moments through order $8$ of $\nu_{qt}$ exclude an affine Askey-Wilson law at every base $0<r<1$. At $q=2/5$, $t=7$, there is a continuous Askey-Wilson law at a different base with the same moments through order $8$.
+\end{thm}
+\begin{proof}
+The first assertion follows from a finite sign computation for the $2$ equations in Lemma~\ref{other}. We give the certificate, reproducible with \texttt{check\_range.py}. The idea is to separate the coefficient pairs from the origin by a line, allowing a different line on each box.
+
+Use the unit cube in the variables $(q,y,r,v)$, with $t=69y/10$ and $w=v/(1-v)$. Form the pair of polynomials
+\[
+ 10^3(1-v)^3\left(rL_7 F,G\right)
+\]
+of degrees bounded coordinatewise by $(7,3,14,3)$. The extra factor $rL_7$ is positive in the domain. Expand both in the same product basis, using $x^i(1-x)^{d-i}$ for each coordinate of degree bound $d$. To do this replace each power $x^j$ by $x^j(x+1-x)^{d-j}$ and expand in $x$ and $1-x$.
+
+Bisect the coordinates cyclically in the order $v,r,q,y$, beginning with the whole cube, rescaling each child to the unit cube. In the coordinate being bisected the matrix for the left child, up to a common positive factor, has entries
+\[
+ M_{ji}=2^{d-j}\binom{d-i}{j-i}\quad (0\leq i\leq j\leq d),
+\]
+and zero elsewhere, by substitution of $x/2$ and multiplication by $2^d$. Reverse both indices for the right child.
+
+After at least $2$ bisections on a branch, stop as soon as the nonzero coefficient pairs $(f,g)$ in that box satisfy
+\[
+ \lambda f+s g>0
+\]
+for a common $\lambda$ and $s\in\{1,-1\}$. For each sign compare the strict lower and upper bounds on $\lambda$ by cross multiplication, testing $sg>0$ when $f=0$. This gives $724$ terminal boxes, of maximum depth $30$. At each vertex with $0<r,v<1$ the corresponding extreme coefficient pair is nonzero. These checks use only integers. Each basis function is $\geq0$, and every point with $0<r,v<1$ has a positive basis value at the index of such a vertex, since both coordinates have been split. Thus the same linear combination is strictly positive there. This includes the faces $q=0,1$ and $y=1$.
+
+For the second assertion fix $q=2/5$, $t=7$. For $0.508\leq r\leq0.510$ the quadratic $F$ in $w$ has positive leading coefficient and opposite signs $-,+$ at $0.475,0.478$. Its unique root between these numbers varies continuously. At the left and right endpoints in $r$ this root lies respectively in
+\[
+ 10^{-5}(47743,47744),\qquad 10^{-5}(47518,47519).
+\]
+The signs of $G$ on these intervals at the corresponding endpoints are respectively positive and negative. These rational sign tests use the interval substitution of Section 7 and are included in the same program. Hence $F=G=0$ somewhere on the branch. Throughout the rectangle we have $-1/20<P<0$, $6<C<8$ and $|D/C|<1/3$ by the formulas of Lemma~\ref{other}. Thus $a^2,b^2$ lie on opposite sides of zero in $(-1,1)$, proving admissibility.
+\end{proof}
+
+For the character range $0<t\leq1$ there is a shorter certificate. Take
+\[
+ G+rJ_3L_7VF
+\]
+and substitute $q=x/(1+x)$, $t=y/(1+y)$, $r=z/(1+z)$. For $w$ use either $u/(2+2u)$ or $(1+u)/2$, covering both sides of $1/2$. Clearing denominators in degrees $(7,3,15,3)$ gives respectively $1856$ and $2016$ positive coefficients and no negative ones. The sign stays strict at $q=1$ and $t=1$ by taking leading coefficients, as checked in \texttt{check\_range.py}.
+
+When both $t$ and $r$ vary, more moments can agree. We use a contraction argument to certify the following example found numerically by Claude.
+
+\begin{thm}\label{near}
+For some $0<q<r<1$ and $19<t<20$, the moments of $\nu_{qt}$ through order $13$ agree with those of a scaled continuous Askey-Wilson law at base $r$. Their moments of order $14$ differ.
+\end{thm}
+\begin{proof}
+Put $x=(q,t,r,P)$, $L=(1+r)(1-P)$ and choose
+\[
+ C=\frac{trL-U(1-Pr^3)}{L(r-1)},\qquad D=t(1-Pr)-C(1+P).
+\]
+This gives $B_1=t$, $B_2=U$ in Lemma~\ref{awform}. Put $\Phi(x)=(b_j-B_j)_{3\leq j\leq6}$. In the maximum norm consider the closed ball $K$ of radius $\epsilon=10^{-16}$ about
+\[
+ x_0=\epsilon(2053560962932221,191926283511972162,2327603067921204,-6042333197086).
+\]
+For a fixed rational matrix $Y$, the program \texttt{check\_match.py} verifies the following bounds in the maximum norm and its induced matrix norm
+\[
+ \|Y\Phi(x_0)\|<\epsilon/3,\qquad
+ \sup_{x\in K}\|I-Y\Phi'(x)\|<1/200.
+\]
+For reproducibility, compute the moments to order $14$ by the tensor rule of Section 7 in the basis $1$ and the sign function. A word of length $k$ containing $l$ sign functions needs at least $k+l$ more steps to close. Use $h_j=\int x^jP_j(x)\,d\nu_{qt}(x)$ and $b_j=h_j/h_{j-1}$ successively. Carry the 4 derivatives by the product and quotient rules, rounding interval endpoints outwards to multiples of $10^{-60}$. For $Y$ invert the matrix of lower endpoints of $\Phi'(x_0)$ over the rationals and truncate the result towards zero on the same grid. The same computation gives on $K$
+\[
+ 19<C<20,\qquad -25<10^3D/C<-23,\qquad 41<10^7(b_7-B_7)<44.
+\]
+The derivative bound gives a Lipschitz constant below $1/200$ for $x\to x-Y\Phi(x)$. The image of any $x\in K$ has distance at most $\epsilon/3+\epsilon/200$ from $x_0$, so this is a contraction of $K$ into itself. Since $Y\Phi'(x_0)$ is invertible, so is $Y$. Thus the fixed point solves $\Phi=0$. The roots $a^2,b^2$ of $z^2-(D/C)z+P$ lie in $(-1,0)$ and $(0,1)$, by the signs at $-1,0,1$. Hence the 4 parameters $\pm a,\pm b$ are admissible and have modulus less than $1$. By symmetry the first 6 lower coefficients determine the moments through order $13$. At order $14$ the difference is $b_1\ldots b_6(b_7-B_7)>0$, by the unique path reaching height $7$.
+\end{proof}
+
+Combining the 2 computations gives the following result.
+
+\begin{thm}\label{comparisonbases}
+The first $8$ moments of the restricted-crossing law $\nu_{qt}$ of $H_N$ exclude every affine Askey-Wilson law at base $r$ for
+\[
+ 0\leq q\leq1,\qquad 0<t\leq69/10,\qquad 0<r<1.
+\]
+At $q=2/5$, $t=7$ there is a match through order $8$. For some $19<t<20$ and $0<q<r<1$ there is a match through order $13$ and a discrepancy at order $14$.
+\end{thm}
+\begin{proof}
+Theorem~\ref{range} gives both assertions at order $8$. Theorem~\ref{near} gives the last assertion.
+\end{proof}
+
+Thus any uniform exclusion by initial moments for arbitrary times and bases must use at least order $14$. The sufficiency of this order is open.
+
+\begin{question}
+Can $\nu_{qt}$ be an affine Askey-Wilson law at a different base $0<r<1$ for some $0<q<1$ and $t>69/10$? More specifically, do moments through order $14$ already exclude all such matches?
+\end{question}
+
+At $q=0$ Theorem~\ref{free} rules out any base, and at $q=1$ Theorem~\ref{class} does the same. For the easy square the distinction is already visible at the endpoints. A single point in the canonical measure gives one family of orthogonal polynomials throughout. With 2 opposite points, Charlier enters twice at the classical end and associated Jacobi enters twice at the free end at time $1$.
+
+\phantomsection\addcontentsline{toc}{section}{References}
+\begin{thebibliography}{99}
+
+\bibitem{ans} M. Anshelevich, Partition-dependent stochastic measures and $q$-deformed cumulants, \emph{Doc. Math.} \textbf{6} (2001), 343-384.
+
+\bibitem{anslin} M. Anshelevich, Linearization coefficients for orthogonal polynomials using stochastic processes, \emph{Ann. Probab.} \textbf{33} (2005), 114-136.
+
+\bibitem{am} M. Anshelevich and W. Mlotkowski, Semigroups of distributions with linear Jacobi parameters, \emph{J. Theoret. Probab.} \textbf{25} (2012), 1173-1206.
+
+\bibitem{aw} R. Askey and J. Wilson, Some basic hypergeometric orthogonal polynomials that generalize Jacobi polynomials, \emph{Mem. Amer. Math. Soc.} \textbf{54} (1985), no. 319, 1-55.
+
+\bibitem{nv} T. Banica, Normal random variables, arXiv:2609.06859 (2026).
+
+\bibitem{bessel} T. Banica, S.T. Belinschi, M. Capitaine and B. Collins, Free Bessel laws, \emph{Canad. J. Math.} \textbf{63} (2011), 3-37.
+
+\bibitem{bc} T. Banica and S. Curran, Decomposition results for Gram matrix determinants, \emph{J. Math. Phys.} \textbf{51} (2010), 113503.
+
+\bibitem{lib} T. Banica and R. Speicher, Liberation of orthogonal Lie groups, \emph{Adv. Math.} \textbf{222} (2009), 1461-1501.
+
+\bibitem{bp} H. Bercovici and V. Pata, Stable laws and domains of attraction in free probability theory, with an appendix by P. Biane, \emph{Ann. of Math.} \textbf{149} (1999), 1023-1060.
+
+\bibitem{bv} H. Bercovici and D. Voiculescu, Free convolution of measures with unbounded support, \emph{Indiana Univ. Math. J.} \textbf{42} (1993), 733-773.
+
+\bibitem{bgs} J. Bernstein, D. Gourevitch and S. Sahi, Hypergeometric orthogonal polynomials of Jacobi type, arXiv:2401.14715 (2024).
+
+\bibitem{biane} P. Biane, Some properties of crossings and partitions, \emph{Discrete Math.} \textbf{175} (1997), 41-53.
+
+\bibitem{bb} M. Bozejko and W. Bryc, On a class of free L\'evy laws related to a regression problem, \emph{J. Funct. Anal.} \textbf{236} (2006), 59-77.
+
+\bibitem{bd} M. Bozejko and N. Demni, Generating functions of Cauchy-Stieltjes type for orthogonal polynomials, \emph{Infin. Dimens. Anal. Quantum Probab. Relat. Top.} \textbf{12} (2009), 91-98.
+
+\bibitem{beh} M. Bozejko, W. Ejsmont and T. Hasebe, Fock space associated to Coxeter groups of type B, \emph{J. Funct. Anal.} \textbf{269} (2015), 1769-1795.
+
+\bibitem{bs} M. Bozejko and R. Speicher, An example of a generalized Brownian motion, \emph{Comm. Math. Phys.} \textbf{137} (1991), 519-531.
+
+\bibitem{crossing} Codex, Banica and Claude, Crossing distances and quantum reflection groups, zenodo:24576319 (2026).
+
+\bibitem{gx} I.M. Gessel and G. Xin, The generating function of ternary trees and continued fractions, \emph{Electron. J. Combin.} \textbf{13} (2006), R53.
+
+\bibitem{hm} M. Hinz and W. Mlotkowski, Limit measures related to the conditionally free convolution, \emph{Bull. Pol. Acad. Sci. Math.} \textbf{56} (2008), 75-81.
+
+\bibitem{ksz} D. Kim, D. Stanton and J. Zeng, The combinatorics of the Al-Salam-Chihara $q$-Charlier polynomials, \emph{S\'em. Lothar. Combin.} \textbf{54} (2006), B54i.
+
+\bibitem{kls} R. Koekoek, P.A. Lesky and R.F. Swarttouw, Hypergeometric orthogonal polynomials and their $q$-analogues, Springer (2010).
+
+\bibitem{koon} T.H. Koornwinder, The relationship between Zhedanov's algebra AW(3) and the double affine Hecke algebra in the rank one case, \emph{SIGMA} \textbf{3} (2007), 063.
+
+\bibitem{let} J. Letessier, Co-recursive associated Jacobi polynomials, \emph{J. Comput. Appl. Math.} \textbf{57} (1995), 203-213.
+
+\bibitem{lil} Lynx and Chat, Lost in liberation: Bercovici-Pata vs Meixner, zenodo:25314792 (2026).
+
+\bibitem{rational} W. Mlotkowski, Probability distributions with rational free $R$-transform, arXiv:2111.10150 (2021).
+
+\bibitem{raney} W. Mlotkowski, K.A. Penson and K. Zyczkowski, Densities of the Raney distributions, \emph{Doc. Math.} \textbf{18} (2013), 1573-1596.
+
+\bibitem{rw} S. Raum and M. Weber, The full classification of orthogonal easy quantum groups, \emph{Comm. Math. Phys.} \textbf{341} (2016), 751-779.
+
+\bibitem{run} H.-J. Runckel, Meromorphic extension of analytic continued fractions across their divergence line with applications to orthogonal polynomials, \emph{Trans. Amer. Math. Soc.} \textbf{334} (1992), 183-212.
+
+\bibitem{syq} N. Saitoh and H. Yoshida, $q$-deformed Poisson random variables on $q$-Fock space, \emph{J. Math. Phys.} \textbf{41} (2000), 5767-5772.
+
+\bibitem{syfree} N. Saitoh and H. Yoshida, The infinite divisibility and orthogonal polynomials with a constant recursion formula in free probability theory, \emph{Probab. Math. Statist.} \textbf{21} (2001), 159-170.
+
+\bibitem{simon} B. Simon, Meromorphic Jost functions and asymptotic expansions for Jacobi parameters, \emph{Funct. Anal. Appl.} \textbf{41} (2007), 143-153.
+
+\bibitem{gram} Teo 2.0 and Astra 6.2, Factorization of easy Gram determinants, zenodo:24705573 (2026).
+
+\bibitem{voic} D. Voiculescu, Addition of certain non-commuting random variables, \emph{J. Funct. Anal.} \textbf{66} (1986), 323-346.
+
+\bibitem{wimp} J. Wimp, Explicit formulas for the associated Jacobi polynomials and some applications, \emph{Canad. J. Math.} \textbf{39} (1987), 983-1000.
+
+\end{thebibliography}
+\end{document}
